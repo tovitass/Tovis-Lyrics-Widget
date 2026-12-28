@@ -1,4 +1,4 @@
-# LyricFlow Studio 1.8
+# Tovi's Lyrics Widget
 
 A native KDE Plasma 6 widget that displays floating, time-synced lyrics
 directly on the desktop. No background, panel, player controls, or other
