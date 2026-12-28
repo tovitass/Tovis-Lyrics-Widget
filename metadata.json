@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "io.github.tovitas.lyricflow",
+    "Name": "LyricFlow Studio",
+    "Description": "Custom kinetic typography and floating lyrics",
+    "Icon": "music-note-16th",
+    "Category": "Multimedia",
+    "Version": "1.8.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "Tovitas"
+      }
+    ],
+    "Website": "https://tovitas.neocities.org/"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
