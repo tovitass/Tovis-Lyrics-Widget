@@ -1,7 +1,7 @@
 {
   "KPackageStructure": "Plasma/Applet",
   "KPlugin": {
-    "Id": "io.github.tovitas.lyricflow",
+    "Id": "tovis-lyrics-widget",
     "Name": "LyricFlow Studio",
     "Description": "Custom kinetic typography and floating lyrics",
     "Icon": "music-note-16th",
